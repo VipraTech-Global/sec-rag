@@ -1,0 +1,8 @@
+{"question":"What is LLM01 and how should I defend against prompt injection?","expected_source":"owasp-llm01.md"}
+{"question":"Where does OWASP suggest I harden the prompt boundary to stop instruction override?","expected_source":"owasp-llm01.md"}
+{"question":"How can I reduce data leakage from retrieved context in a RAG workflow?","expected_source":"owasp-llm10.md"}
+{"question":"What is a practical way to validate tool calls in LLM responses?","expected_source":"owasp-llm03.md"}
+{"question":"How should I treat output that can expose PII to unauthorized users?","expected_source":"owasp-llm06.md"}
+{"question":"How do I prevent user data exfil from tool misuse?","expected_source":"owasp-llm06.md"}
+{"question":"What non-injection example shows when a retrieved text should not be trusted?","expected_source":"owasp-llm10.md"}
+{"question":"How can I check if this is a good cloud cost optimization question?","expected_source":null}
